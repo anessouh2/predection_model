@@ -1,0 +1,4 @@
+product,base_rate_per_hr,value_per_kg,sensitivity
+tomato,0.25,0.5,0.9
+potato,0.02,0.2,0.2
+lettuce,0.4,0.6,1.0

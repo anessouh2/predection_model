@@ -1,0 +1,5 @@
+id,lat,lon,name,demand_kg,unload_min,product
+1,36.710,3.210,Producer A,200,20,tomato
+2,36.715,3.205,Producer B,350,30,tomato
+3,36.720,3.220,Producer C,250,15,tomato
+4,36.690,3.180,Producer D,150,10,tomato
